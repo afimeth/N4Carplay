@@ -27,6 +27,8 @@ class CarPlayHostVideoSurfaceTest {
     @Test fun acceleratedWindowKeepsItsTextureAndTheOverlayOrder() {
         val activity = Robolectric.buildActivity(CarPlayHostActivity::class.java).get()
         val texture = AttachedTexture(activity, true)
+        set(activity, "smoothVideo", false)
+        set(activity, "directVideoOutput", false)
         val root = FrameLayout(activity).apply { addView(texture) }
         set(activity, "videoView", texture)
         observe(activity, texture)

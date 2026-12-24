@@ -769,7 +769,8 @@ class CarPlayHostSettingsTest {
         assertEquals(original, field("displayScaleTenths"))
         assertEquals(3, field("gestureFingerCount"))
         invoke("openSettingsMenu")
-        assertEquals(original * 10 - CarPlayDisplayScale.MIN_PERCENT, resolutionSlider().progress)
+        assertEquals(AirPlayPersistence.loadDisplayScalePercent(activity) - CarPlayDisplayScale.MIN_PERCENT,
+            resolutionSlider().progress)
         assertEquals(activity.getString(R.string.settings_gesture_fingers, 3), gestureButton().text)
     }
 
@@ -1163,6 +1164,7 @@ class CarPlayHostSettingsTest {
 
     // Galaxy Note20 in portrait: the menu said "1080 x 2249 -> 1080 x 2250" while DiPlay asked for 1080x2248.
     @Test fun theDisplaySummaryNamesTheSizeThatIsRequested() {
+        AirPlayPersistence.saveDisplayScalePercent(activity, 100)
         setField("activeDisplaySize", displaySize(1080, 2249))
         invoke("openSettingsMenu")
         invoke("updateResolutionMenu")

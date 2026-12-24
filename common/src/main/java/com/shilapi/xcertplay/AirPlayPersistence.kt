@@ -160,8 +160,14 @@ object AirPlayPersistence {
     private const val SAFE_AREA_KEY_PREFIX = "safe_area_"
     private const val CUSTOM_ICON_FILE = "airplay-icon.png"
 
-    const val DEFAULT_MANUFACTURER = "DiPlay"
-    const val DEFAULT_MODEL = "DiPlay"
+    // N4Carplay: measured on an OPPO A5 2020 (Snapdragon 665, 1600x720); see README.
+    private const val DEFAULT_FPS = 60
+    private const val DEFAULT_DISPLAY_SCALE_PERCENT = 150
+    /** The host starts its fields from these two: a mismatch before its first view exists rebuilds it for nothing. */
+    internal const val DEFAULT_SMOOTH_VIDEO = true
+    internal const val DEFAULT_DIRECT_VIDEO_OUTPUT = true
+    const val DEFAULT_MANUFACTURER = "N4Carplay"
+    const val DEFAULT_MODEL = "N4Carplay"
     const val DEFAULT_OEM_LABEL = "BYD"
     const val DEFAULT_CAR_BRAND = "default"
     const val DEFAULT_MFI_I2C_PATH = "/dev/i2c-1"
@@ -176,9 +182,12 @@ object AirPlayPersistence {
     }
 
     fun loadDisplayScalePercent(context: Context): Int =
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .getInt("display_scale_percent", loadDisplayScaleTenths(context) * 10)
-            .coerceIn(CarPlayDisplayScale.MIN_PERCENT, CarPlayDisplayScale.MAX_PERCENT)
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).let { prefs ->
+            // A scale saved by the older tenths setting still wins over the default.
+            val fallback = if (prefs.contains(KEY_DISPLAY_SCALE_TENTHS)) loadDisplayScaleTenths(context) * 10
+                else DEFAULT_DISPLAY_SCALE_PERCENT
+            prefs.getInt("display_scale_percent", fallback)
+        }.coerceIn(CarPlayDisplayScale.MIN_PERCENT, CarPlayDisplayScale.MAX_PERCENT)
 
     fun saveDisplayScalePercent(context: Context, percent: Int) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit()
@@ -785,7 +794,7 @@ object AirPlayPersistence {
 
     fun loadFps(context: Context): Int = AirPlayDisplaySettings.sanitizeFps(
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .getInt(KEY_FPS, 30),
+            .getInt(KEY_FPS, DEFAULT_FPS),
     )
 
     /** Music buffer for the session's transport. Wireless and wired USB have separate settings. */
@@ -890,7 +899,7 @@ object AirPlayPersistence {
     }
 
     fun loadSmoothVideo(context: Context): Boolean =
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_SMOOTH_VIDEO, false)
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_SMOOTH_VIDEO, DEFAULT_SMOOTH_VIDEO)
 
     fun saveSmoothVideo(context: Context, enabled: Boolean) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_SMOOTH_VIDEO, enabled).apply()
@@ -973,7 +982,8 @@ object AirPlayPersistence {
     }
 
     fun loadDirectVideoOutput(context: Context): Boolean =
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_DIRECT_VIDEO_OUTPUT, false)
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .getBoolean(KEY_DIRECT_VIDEO_OUTPUT, DEFAULT_DIRECT_VIDEO_OUTPUT)
 
     fun saveDirectVideoOutput(context: Context, enabled: Boolean) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_DIRECT_VIDEO_OUTPUT, enabled).apply()
@@ -995,7 +1005,7 @@ object AirPlayPersistence {
     }
 
     fun loadLowLatencyDecoder(context: Context): Boolean =
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_LOW_LATENCY_DECODER, false)
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_LOW_LATENCY_DECODER, true)
 
     fun saveLowLatencyDecoder(context: Context, enabled: Boolean) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_LOW_LATENCY_DECODER, enabled).apply()

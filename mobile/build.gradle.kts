@@ -14,11 +14,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.shihab.diplay"
+        applicationId = "tech.n4u.n4carplay"
         minSdk = 24
         targetSdk = 37
-        versionCode = 42
-        versionName = "0.2.23"
+        versionCode = 1
+        versionName = "0.1.0"
 
     }
 
@@ -39,8 +39,8 @@ android {
 
     buildTypes {
         debug {
-            applicationIdSuffix = ".hudtest"
-            versionNameSuffix = "-hud-test"
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
         }
         release {
             optimization {

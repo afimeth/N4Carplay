@@ -26,7 +26,7 @@ import org.robolectric.util.ReflectionHelpers
 class VideoGearProblemTest {
     private val context: Context = RuntimeEnvironment.getApplication()
     private val prefs get() = context.getSharedPreferences("diplay_last_problem", Context.MODE_PRIVATE)
-    private val off = "Videos can’t play on the car screen: DiPlay can’t read the gear."
+    private val off = "Videos can’t play on the car screen: N4Carplay can’t read the gear."
     private val stamp = "\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2} [+-]\\d{4}"
 
     @Before fun setUp() {

@@ -226,7 +226,7 @@ open class CarPlayHostActivity : ComponentActivity() {
             vehicleSpeedEnabled = locationReportingEnabled &&
                 (com.shilapi.xcertplay.hud.BydOutputSettings.wheelSpeedToIphoneActive(this) || EcarxWheelSpeed.present()),
         ),
-        label = "DiPlay",
+        label = "N4Carplay",
         hostName = "diplay-" + DiPlayBootstrap.deviceId(airPlayIdentity).replace(":", "").lowercase(),
         hostMac = DiPlayBootstrap.deviceId(airPlayIdentity).split(":").map { it.toInt(16).toByte() }.toByteArray(),
         wirelessBluetoothDeviceAddress = DiPlayPreferences.phoneAddress(this),
@@ -415,9 +415,9 @@ open class CarPlayHostActivity : ComponentActivity() {
         }
     }
     // Smooth video (a setting): SurfaceView output with frames released at the iPhone's frame time.
-    private var smoothVideo = false
+    private var smoothVideo = AirPlayPersistence.DEFAULT_SMOOTH_VIDEO
     // Direct video output (a setting): SurfaceView output with frames shown as soon as they are decoded.
-    private var directVideoOutput = false
+    private var directVideoOutput = AirPlayPersistence.DEFAULT_DIRECT_VIDEO_OUTPUT
     // Diagnostics setting: a game-style FPS counter over the picture.
     private var fpsCounter: FpsCounterOverlay? = null
     // Sinks whose sessions are being torn down; their decoders may still render to the current surface
@@ -2241,7 +2241,7 @@ open class CarPlayHostActivity : ComponentActivity() {
             gravity = Gravity.CENTER
         }
         val icon = ImageView(this).apply {
-            setImageResource(R.drawable.ic_carplay)
+            setImageResource(R.drawable.ic_n4_mark)
             contentDescription = getString(R.string.carplay)
         }
         panel.addView(icon, LinearLayout.LayoutParams(dp(88), dp(88)))
@@ -5461,7 +5461,7 @@ open class CarPlayHostActivity : ComponentActivity() {
         appendLog(MusicOutputDiagnostics.read(AirPlayPersistence.loadMediaAudioChannel(this))
             .summary(audioOffered = !carBluetoothAudio))
         return AirPlayConfig(
-            deviceName = "DiPlay",
+            deviceName = "N4Carplay",
             deviceId = DiPlayBootstrap.deviceId(airPlayIdentity),
             btMac = DiPlayBluetooth.localAddress(this) ?: DiPlayBootstrap.deviceId(airPlayIdentity),
             sourceVersion = "950.7.1",

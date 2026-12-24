@@ -1094,6 +1094,7 @@ class CarPlayHostDisplaySizeTest {
     @Test fun aHostThatAdoptsTheSessionStillNamesItsHotspot() {
         val display = CarPlaySessionDisplay(1920, 990, Surface.ROTATION_0, true, true, 1920, 990)
         val sink = AndroidMediaSink()
+        setField("smoothVideo", false)
         val controller = CarPlayController(activity,
             CarPlayRuntimeConfig(mfiTarget = MfiTarget.LOCAL, identification = Iap2IdentificationConfig(
                 name = "test", modelIdentifier = "test", manufacturer = "test", serialNumber = "test",
@@ -1125,6 +1126,7 @@ class CarPlayHostDisplaySizeTest {
     @Test fun adoptingABackgroundSessionPreservesItsCanvasOnResize() {
         val display = CarPlaySessionDisplay(1536, 792, Surface.ROTATION_0, true, true, 1920, 990)
         val sink = AndroidMediaSink()
+        setField("smoothVideo", false)
         val controller = CarPlayController(activity,
             CarPlayRuntimeConfig(mfiTarget = MfiTarget.LOCAL, identification = Iap2IdentificationConfig(
                 name = "test", modelIdentifier = "test", manufacturer = "test", serialNumber = "test",
@@ -1162,6 +1164,7 @@ class CarPlayHostDisplaySizeTest {
         installBydCarSettings(activity)
         AirPlayPersistence.saveAdbClusterEnabled(activity, true)
         val sink = AndroidMediaSink()
+        setField("smoothVideo", false)
         val display = CarPlaySessionDisplay(1920, 990, Surface.ROTATION_0, true, true, 1920, 990)
         try {
             for ((clusterSize, native) in listOf((1920 to 720) to true, (1280 to 720) to false, null to false)) {
@@ -1187,6 +1190,7 @@ class CarPlayHostDisplaySizeTest {
         org.mockito.Mockito.`when`(controller.nowPlayingSnapshot()).thenReturn(CarPlayNowPlaying())
         org.mockito.Mockito.`when`(controller.activeAirPlaySession()).thenReturn(session)
         val sink = AndroidMediaSink()
+        setField("smoothVideo", false)
         try {
             CarPlayBackgroundSession.store(controller, sink, 1920, 990, Any(),
                 CarPlaySessionDisplay(1920, 990, Surface.ROTATION_0, true, true, 1920, 990)) {}

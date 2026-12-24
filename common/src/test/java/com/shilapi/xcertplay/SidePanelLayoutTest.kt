@@ -98,6 +98,7 @@ class SidePanelLayoutTest {
         val display = CarPlaySessionDisplay(2560, 1440, Surface.ROTATION_0, true, true, 2560, 1440, areas)
         val controller = mock(CarPlayController::class.java)
         CarPlayBackgroundSession.store(controller, sink, 2560, 1440, Any(), display) {}
+        set("smoothVideo", false)
         set("sidePanelShown", false)
         panel.visibility = View.GONE
         assertEquals(true, activity.javaClass.getDeclaredMethod("adoptBackgroundSession")

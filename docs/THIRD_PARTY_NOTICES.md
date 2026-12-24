@@ -1,5 +1,9 @@
 # Credits and license notices
 
+## N4Carplay
+
+N4Carplay is a modified version of [DiPlay by shihabal3amri](https://github.com/shihabal3amri/DiPlay) 0.2.23, changed from 25 December 2026. `README.md` lists the changes; the original README is retained in `docs/DIPLAY-README.md`.
+
 ## Receiver
 
 DiPlay is a modified version of [xcertplay by shilapi](https://github.com/shilapi/xcertplay). The upstream receiver is licensed under GNU GPL version 3; the full text is in `LICENSE` and the original README is retained in `docs/UPSTREAM-README.md`.
@@ -10,13 +14,9 @@ Upstream credits [LIVI](https://github.com/f-io/LIVI) and [Showcase](https://git
 
 `common/src/main/java/com/shilapi/xcertplay/DiPlayActivity.kt` adapts the palette, visual arrangement and interface copy of the [DiAuto project](https://github.com/shihabal3amri/DiAuto). DiAuto's source is licensed under AGPL version 3. The UI file is marked AGPL-3.0-only; its license text is included in `docs/licenses/DiAuto-AGPL-3.0.txt`.
 
-## CarPlay icon
+## CarPlay name
 
-The unmodified icon was obtained from Apple's developer site at:
-
-https://developer.apple.com/assets/elements/icons/carplay/carplay-96x96_2x.png
-
-CarPlay and the CarPlay icon are Apple Inc. marks/assets. This asset is not covered by the project's open-source code license. Its use here does not imply Apple approval or certification.
+CarPlay is an Apple Inc. mark. N4Carplay does not include Apple's CarPlay icon; it uses its own N4 mark.
 
 ## Runtime dependencies
 
