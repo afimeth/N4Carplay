@@ -858,12 +858,12 @@
     <string name="car_button_icon">Icon</string>
     <string name="car_button_icon_custom">Custom icon</string>
     <string name="car_button_name">Name</string>
-    <string name="car_button_description">CarPlay shows this icon and name in its app list. Tap it to return to the car\'s own screen. Changes apply the next time CarPlay connects.</string>
+    <string name="car_button_description">CarPlay shows this icon and name in its app list. Tap it to open N4Carplay\'s home screen. Changes apply the next time CarPlay connects.</string>
     <string name="car_button_saved_next_connection">Saved. CarPlay shows the new icon and name the next time it connects.</string>
     <string name="this_head_unit_has_no_image_picker">This head unit has no image picker.</string>
     <string name="settings_car_brand_title">Car brand badge</string>
     <string name="settings_car_brand_summary">Picks the BYD-series badge CarPlay shows in its app list. The name is only updated when it is still the default or a badge name. Choosing a badge replaces a custom image.</string>
-    <string name="settings_car_brand_default">Default (BYD)</string>
+    <string name="settings_car_brand_default">Default (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>

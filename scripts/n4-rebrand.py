@@ -31,13 +31,17 @@ LITERALS = {
     S + "telecom/TelecomPhoneAudioBackend.kt": ['"DiPlay call audio"'],
 }
 
+# The car button inside CarPlay: its default badge is N4Carplay's (res/raw/ic_car_home.png), not BYD's.
+DEFAULT_BADGE = re.compile(r'(<string name="settings_car_brand_default">[^<]*)BYD')
+LABEL = (J + "AirPlayPersistence.kt", 'DEFAULT_OEM_LABEL = "BYD"', 'DEFAULT_OEM_LABEL = "N4Carplay"')
+
 changed, missing = [], []
 listed = subprocess.run(["git", "ls-files", "common/src/main/res", "mobile/src/main/res"],
                         cwd=ROOT, capture_output=True, text=True, check=True).stdout.split("\n")
 for name in (n for n in listed if n.endswith("strings.xml")):
     path = ROOT / name
     text = path.read_text(encoding="utf-8")
-    new = WORD.sub(NEW, text)
+    new = DEFAULT_BADGE.sub(rf"\1{NEW}", WORD.sub(NEW, text))
     if new != text:
         path.write_text(new, encoding="utf-8")
         changed.append(name)
@@ -54,6 +58,14 @@ for name, snippets in LITERALS.items():
     if new != text:
         path.write_text(new, encoding="utf-8")
         changed.append(name)
+
+path = ROOT / LABEL[0]
+text = path.read_text(encoding="utf-8")
+if LABEL[1] in text:
+    path.write_text(text.replace(LABEL[1], LABEL[2]), encoding="utf-8")
+    changed.append(LABEL[0])
+elif LABEL[2] not in text:
+    missing.append(f"{LABEL[0]}: {LABEL[1]}")
 
 print(f"{len(changed)} files changed")
 if missing:

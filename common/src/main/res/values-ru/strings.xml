@@ -759,11 +759,11 @@
     <string name="car_button_icon">Значок</string>
     <string name="car_button_icon_custom">Свой значок</string>
     <string name="car_button_name">Название</string>
-    <string name="car_button_description">CarPlay показывает этот значок и название в списке приложений. Нажмите его, чтобы вернуться на экран автомобиля. Изменения применятся при следующем подключении CarPlay.</string>
+    <string name="car_button_description">CarPlay показывает этот значок и название в списке приложений. Нажмите его, чтобы открыть главный экран N4Carplay. Изменения применятся при следующем подключении CarPlay.</string>
     <string name="car_button_saved_next_connection">Сохранено. CarPlay покажет новый значок и название при следующем подключении.</string>
     <string name="settings_car_brand_title">Значок бренда</string>
     <string name="settings_car_brand_summary">Выберите значок серии BYD, который CarPlay показывает в списке приложений. Название обновляется, только если оно по умолчанию или совпадает с названием значка. Выбор значка заменяет пользовательское изображение.</string>
-    <string name="settings_car_brand_default">По умолчанию (BYD)</string>
+    <string name="settings_car_brand_default">По умолчанию (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>

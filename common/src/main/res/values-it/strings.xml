@@ -832,11 +832,11 @@
     <string name="car_button_icon">Icona</string>
     <string name="car_button_icon_custom">Icona personalizzata</string>
     <string name="car_button_name">Nome</string>
-    <string name="car_button_description">CarPlay mostra questa icona e questo nome nel suo elenco di app. Toccala per tornare alla schermata dell’auto. Le modifiche si applicano alla prossima connessione di CarPlay.</string>
+    <string name="car_button_description">CarPlay mostra questa icona e questo nome nel suo elenco di app. Toccala per aprire la schermata iniziale di N4Carplay. Le modifiche si applicano alla prossima connessione di CarPlay.</string>
     <string name="car_button_saved_next_connection">Salvato. CarPlay mostrerà la nuova icona e il nuovo nome alla prossima connessione.</string>
     <string name="settings_car_brand_title">Logo del marchio</string>
     <string name="settings_car_brand_summary">Scegli il logo della serie BYD che CarPlay mostra nell’elenco app. Il nome viene aggiornato solo se resta quello predefinito o il nome di un logo. La scelta di un logo sostituisce l’immagine personalizzata.</string>
-    <string name="settings_car_brand_default">Predefinito (BYD)</string>
+    <string name="settings_car_brand_default">Predefinito (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>

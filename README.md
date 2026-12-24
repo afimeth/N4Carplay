@@ -11,6 +11,8 @@ CarPlay alıcısının tamamı DiPlay ve onun temeli olan [xcertplay](https://gi
 
 - Ad, uygulama kimliği (`tech.n4u.n4carplay`) ve ikon. DiPlay ile yan yana kurulabilir.
 - Güncelleme denetimi DiPlay'in değil bu deponun sürümlerine bakar.
+- CarPlay'in içindeki araç düğmesi BYD yerine N4 simgesini ve N4Carplay adını taşır. Basınca Android'in ana ekranı
+  değil, N4Carplay'in kendi ekranı açılır; CarPlay arkada çalışmaya devam eder. iPhone ile henüz denenmedi.
 - OPPO A5 2020'de ölçülerek seçilen varsayılanlar:
 
 | Ayar | DiPlay | N4Carplay |

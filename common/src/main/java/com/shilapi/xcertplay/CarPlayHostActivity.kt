@@ -5802,6 +5802,13 @@ open class CarPlayHostActivity : ComponentActivity() {
                 }
             }
 
+            // The session keeps running behind the home screen, which has the way back to CarPlay.
+            override fun onHostUiRequested(session: AirPlaySession) {
+                runOnUiThread {
+                    if (controllerGeneration == restartGeneration && !shuttingDown.get()) showDiPlayHome()
+                }
+            }
+
             override fun onSessionActive(session: AirPlaySession) {
                 runOnUiThread {
                     if (controllerGeneration != restartGeneration) {

@@ -818,11 +818,11 @@
     <string name="car_button_icon">Simge</string>
     <string name="car_button_icon_custom">Özel simge</string>
     <string name="car_button_name">Ad</string>
-    <string name="car_button_description">CarPlay bu simgeyi ve adı uygulama listesinde gösterir. Aracın kendi ekranına dönmek için dokunun. Değişiklikler CarPlay\'in bir sonraki bağlanışında geçerli olur.</string>
+    <string name="car_button_description">CarPlay bu simgeyi ve adı uygulama listesinde gösterir. N4Carplay ana ekranını açmak için dokunun. Değişiklikler CarPlay\'in bir sonraki bağlanışında geçerli olur.</string>
     <string name="car_button_saved_next_connection">Kaydedildi. CarPlay bir sonraki bağlanışında yeni simgeyi ve adı gösterecektir.</string>
     <string name="settings_car_brand_title">Marka amblemi</string>
     <string name="settings_car_brand_summary">CarPlay uygulama listesinde gösterilecek BYD serisi amblemini seçin. Ad yalnızca varsayılan veya bir amblem adı olduğunda güncellenir. Amblem seçmek özel görüntünün yerini alır.</string>
-    <string name="settings_car_brand_default">Varsayılan (BYD)</string>
+    <string name="settings_car_brand_default">Varsayılan (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>

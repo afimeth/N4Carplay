@@ -859,11 +859,11 @@
     <string name="car_button_icon">アイコン</string>
     <string name="car_button_icon_custom">カスタムアイコン</string>
     <string name="car_button_name">名前</string>
-    <string name="car_button_description">このアイコンと名前がCarPlayのアプリ一覧に表示されます。タップすると車の画面に戻ります。変更は次回CarPlay接続時から有効です。</string>
+    <string name="car_button_description">このアイコンと名前がCarPlayのアプリ一覧に表示されます。タップするとN4Carplayのホーム画面が開きます。変更は次回CarPlay接続時から有効です。</string>
     <string name="car_button_saved_next_connection">保存しました。新しいアイコンと名前は次回のCarPlay接続時に表示されます。</string>
     <string name="settings_car_brand_title">カーブランドバッジ</string>
     <string name="settings_car_brand_summary">CarPlay がアプリ一覧に表示する BYD シリーズのバッジを選択します。名前が既定値またはバッジ名の場合にのみ更新されます。バッジを選ぶとカスタム画像は置き換えられます。</string>
-    <string name="settings_car_brand_default">既定 (BYD)</string>
+    <string name="settings_car_brand_default">既定 (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>

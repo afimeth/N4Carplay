@@ -27,7 +27,7 @@ enum class CarBrandBadge(
     ;
 
     companion object {
-        /** Stored values from older builds or unknown keys fall back to the default BYD badge. */
+        /** Stored values from older builds or unknown keys fall back to the default N4Carplay badge. */
         fun fromKey(key: String?): CarBrandBadge =
             entries.firstOrNull { it.key == key } ?: DEFAULT
     }

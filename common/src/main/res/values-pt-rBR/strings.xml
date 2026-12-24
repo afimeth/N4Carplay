@@ -842,7 +842,7 @@
     <string name="car_button_icon">Ícone</string>
     <string name="car_button_icon_custom">Ícone personalizado</string>
     <string name="car_button_name">Nome</string>
-    <string name="car_button_description">O CarPlay mostra este ícone e nome na lista de apps. Toque nele para voltar à tela própria do carro. As mudanças valem na próxima vez que o CarPlay conectar.</string>
+    <string name="car_button_description">O CarPlay mostra este ícone e nome na lista de apps. Toque nele para abrir a tela inicial do N4Carplay. As mudanças valem na próxima vez que o CarPlay conectar.</string>
     <string name="car_button_saved_next_connection">Salvo. O CarPlay mostra o novo ícone e nome na próxima vez que conectar.</string>
     <string name="this_head_unit_has_no_image_picker">Esta central não tem um seletor de imagens.</string>
 
@@ -1115,7 +1115,7 @@
     <string name="settings_car_music_link_drop_description">Em algumas centrais, o link de música Bluetooth do próprio carro com o iPhone pausa a música do CarPlay assim que ela começa. Com isto ligado, o N4Carplay desconecta só esse link de música com o iPhone desta sessão enquanto o CarPlay roda e tenta conectá-lo de novo quando o CarPlay termina; em algumas centrais isso não é possível, e a música Bluetooth do carro pode continuar desligada depois que o CarPlay termina. Onde a central permite, o N4Carplay também desliga o ajuste de música Bluetooth do carro para esse iPhone enquanto o CarPlay roda e o liga de novo depois; se a central for desligada antes disso, o N4Carplay o liga de novo na próxima vez que for aberto. As chamadas pelo Bluetooth do carro e o pareamento continuam. Não faz nada quando o áudio do CarPlay toca pelo Bluetooth do carro. Por cabo, usa o iPhone escolhido no N4Carplay. Vale na próxima conexão.</string>
     <string name="settings_car_brand_title">Emblema da marca do carro</string>
     <string name="settings_car_brand_summary">Escolhe o emblema da série BYD que o CarPlay mostra na lista de apps. O nome só é atualizado quando ainda é o padrão ou o nome de um emblema. Escolher um emblema substitui uma imagem personalizada.</string>
-    <string name="settings_car_brand_default">Padrão (BYD)</string>
+    <string name="settings_car_brand_default">Padrão (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>

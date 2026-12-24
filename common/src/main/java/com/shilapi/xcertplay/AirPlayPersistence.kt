@@ -168,7 +168,7 @@ object AirPlayPersistence {
     internal const val DEFAULT_DIRECT_VIDEO_OUTPUT = true
     const val DEFAULT_MANUFACTURER = "N4Carplay"
     const val DEFAULT_MODEL = "N4Carplay"
-    const val DEFAULT_OEM_LABEL = "BYD"
+    const val DEFAULT_OEM_LABEL = "N4Carplay"
     const val DEFAULT_CAR_BRAND = "default"
     const val DEFAULT_MFI_I2C_PATH = "/dev/i2c-1"
 

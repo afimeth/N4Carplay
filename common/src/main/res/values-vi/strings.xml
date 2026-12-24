@@ -852,7 +852,7 @@
     <string name="car_button_icon">Biểu tượng</string>
     <string name="car_button_icon_custom">Biểu tượng tùy chỉnh</string>
     <string name="car_button_name">Tên</string>
-    <string name="car_button_description">CarPlay hiện biểu tượng và tên này trong danh sách ứng dụng. Nhấn vào để quay lại màn hình riêng của xe. Thay đổi áp dụng vào lần tới CarPlay kết nối.</string>
+    <string name="car_button_description">CarPlay hiện biểu tượng và tên này trong danh sách ứng dụng. Nhấn vào để mở màn hình chính của N4Carplay. Thay đổi áp dụng vào lần tới CarPlay kết nối.</string>
     <string name="car_button_saved_next_connection">Đã lưu. CarPlay sẽ hiện biểu tượng và tên mới vào lần tới kết nối.</string>
     <string name="this_head_unit_has_no_image_picker">Hệ thống giải trí này không có trình chọn ảnh.</string>
     <string name="settings_ambient_title">Đèn viền nội thất (thử nghiệm)</string>
@@ -1130,7 +1130,7 @@
     <string name="settings_usb_charging_medium">Trung bình (1 A)</string>
     <string name="settings_car_brand_title">Huy hiệu thương hiệu xe</string>
     <string name="settings_car_brand_summary">Chọn huy hiệu dòng xe BYD mà CarPlay hiển thị trong danh sách ứng dụng. Tên chỉ được cập nhật khi vẫn là tên mặc định hoặc tên huy hiệu. Chọn một huy hiệu sẽ thay thế ảnh tùy chỉnh.</string>
-    <string name="settings_car_brand_default">Mặc định (BYD)</string>
+    <string name="settings_car_brand_default">Mặc định (N4Carplay)</string>
     <string name="settings_car_brand_wangchao">Dynasty</string>
     <string name="settings_car_brand_haiyang">Ocean</string>
     <string name="settings_car_brand_fangchengbao">Fang Cheng Bao</string>
